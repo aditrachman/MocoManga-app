@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /manga/{docId} {
+      // Semua user yang login boleh baca katalog.
+      allow read: if request.auth != null;
+      // Hanya admin yang boleh menulis manga dan bab.
+      allow write: if request.auth != null
+        && request.auth.token.email == 'admin@gmail.com';
+    }
+  }
+}

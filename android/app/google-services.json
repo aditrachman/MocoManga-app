@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "528531076759",
+    "project_id": "mocomanga-f6502",
+    "storage_bucket": "mocomanga-f6502.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528531076759:android:29c1f1b62a75288a819bd2",
+        "android_client_info": {
+          "package_name": "com.company.mocomanga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbFDkdRxjG1Jk_U7vAeraKCn_n7sTthUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
